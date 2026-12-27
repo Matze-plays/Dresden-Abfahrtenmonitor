@@ -66,6 +66,8 @@ function renderDepartures(departures) {
     return;
   }
 
+  if (departures.length > 9) departures.length = 9;
+
   const now = Date.now();
   const rowsHtml = departures
     .map((dep) => {
