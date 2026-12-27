@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dresden Mosenstraße - Abfahrtsmonitor</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="monitor">
+    <header class="monitor-header">
+      <div class="station-info">
+        <span class="station-badge">DVB / VVO</span>
+        <h1>Dresden Mosenstraße</h1>
+      </div>
+      <div class="clock-area">
+        <div id="clock" class="clock">--:--:--</div>
+        <div id="last-updated" class="last-updated">Lade Daten…</div>
+      </div>
+    </header>
+
+
+    <div id="error-banner" class="error-banner hidden" role="alert"></div>
+
+    <main class="table-wrapper">
+      <table class="departures-table">
+        <thead>
+          <tr>
+            <th class="col-line">Linie</th>
+            <th class="col-dir">Richtung</th>
+            <th class="col-platform">Steig</th>
+            <th class="col-time">Plan / Echtzeit</th>
+            <th class="col-in">In Min.</th>
+            <th class="col-status">Status</th>
+          </tr>
+        </thead>
+        <tbody id="departures-body">
+          <tr>
+            <td colspan="6" class="loading-cell">Abfahrten werden abgerufen…</td>
+          </tr>
+        </tbody>
+      </table>
+    </main>
+
+    <footer class="monitor-footer">
+      <span>Datenquelle: VVO WebAPI (<code>webapi.vvo-online.de/dm</code>)</span>
+      <span>Auto-Refresh alle 30 Sekunden</span>
+    </footer>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
