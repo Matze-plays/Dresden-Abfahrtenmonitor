@@ -45,7 +45,8 @@ body {
   flex-direction: column;
 }
 
-/* Header */
+/* --- Header --- */
+/*--------------------------------------------------------------------*/
 
 .col-line {
   text-align: center;
@@ -98,7 +99,9 @@ body {
   margin-top: 0.2rem;
 }
 
-/* Controls */
+/* --- Controls --- */
+/*--------------------------------------------------------------------*/
+
 .controls {
   display: flex;
   justify-content: space-between;
@@ -146,7 +149,9 @@ body {
   color: var(--text-main);
 }
 
-/* Error Banner */
+/* --- Error Banner --- */
+/*--------------------------------------------------------------------*/
+
 .error-banner {
   background-color: rgba(239, 68, 68, 0.15);
   border-bottom: 1px solid var(--status-cancel);
@@ -159,7 +164,9 @@ body {
   display: none;
 }
 
-/* Table */
+/* --- Table --- */
+/*--------------------------------------------------------------------*/
+
 .table-wrapper {
   overflow-x: auto;
   flex: 1;
@@ -296,7 +303,9 @@ body {
   text-decoration: none;
 }
 
-/* Footer */
+/* --- Footer --- */
+/*--------------------------------------------------------------------*/
+
 .monitor-footer {
   display: flex;
   justify-content: space-between;
