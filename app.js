@@ -106,9 +106,11 @@ function renderDepartures(departures) {
       const platform = dep.Platform?.Name ? dep.Platform.Name : "–";
       const badgeClass = getBadgeClass(dep.Mot);
 
+      const coming_soon = diffMinutes <= 5;
       return `
         <tr class="${isCancelled ? "cancelled" : ""}">
           <td class="col-line">
+            <span class="${coming_soon ? "status-dot-on" : "status-dot-off"}" aria-label="Live"></span>
             <span class="line-badge ${badgeClass}">${dep.LineName}</span>
           </td>
           <td class="col-dir">${dep.Direction}</td>

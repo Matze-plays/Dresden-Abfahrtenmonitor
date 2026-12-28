@@ -46,6 +46,11 @@ body {
 }
 
 /* Header */
+
+.col-line {
+  text-align: center;
+}
+
 .monitor-header {
   background-color: var(--dvb-yellow);
   color: #111317;
@@ -247,6 +252,26 @@ body {
   font-variant-numeric: tabular-nums;
 }
 
+.status-dot-on {
+  display: inline-block;
+  margin-right: 0.5rem;
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  background-color: #22c55e;
+  animation: pulse 1.5s infinite ease-in-out;
+}
+
+.status-dot-off {
+  display: inline-block;
+  margin-right: 0.5rem;
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  background-color: #00000000;
+  animation: pulse 1.5s infinite ease-in-out;
+}
+
 .status-pill {
   display: inline-block;
   padding: 0.2rem 0.55rem;
@@ -285,6 +310,17 @@ body {
 
 .monitor-footer code {
   color: var(--text-main);
+}
+
+@keyframes pulse {
+  0%, 100% {
+    opacity: 1;
+    transform: scale(1);
+  }
+  50% {
+    opacity: 0.25;
+    transform: scale(0.85);
+  }
 }
 
 @media (max-width: 640px) {
