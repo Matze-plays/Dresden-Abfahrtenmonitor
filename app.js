@@ -110,7 +110,7 @@ function renderDepartures(departures) {
       return `
         <tr class="${isCancelled ? "cancelled" : ""}">
           <td class="col-line">
-            <span class="${coming_soon ? "status-dot-on" : "status-dot-off"}" aria-label="Live"></span>
+            <span class="${coming_soon && !isCancelled ? "status-dot-on" : "status-dot-off"}" aria-label="Live"></span>
             <span class="line-badge ${badgeClass}">${dep.LineName}</span>
           </td>
           <td class="col-dir">${dep.Direction}</td>

@@ -197,7 +197,7 @@ body {
   background-color: var(--bg-row-alt);
 }
 
-.departures-table tbody tr.cancelled {
+.departures-table tbody tr.cancelled :not(.col-line) {
   opacity: 0.6;
   text-decoration: line-through;
 }
