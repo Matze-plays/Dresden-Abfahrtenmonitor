@@ -112,7 +112,7 @@ function renderDepartures(departures) {
             <span class="line-badge ${badgeClass}">${dep.LineName}</span>
           </td>
           <td class="col-dir">${dep.Direction}</td>
-          <td class="col-platform">${platform}</td>
+          <!-- <td class="col-platform">${platform}</td> -->
           <td class="col-time">${timeHtml}</td>
           <td class="col-in">${inMinText}</td>
           <td class="col-status">${statusHtml}</td>

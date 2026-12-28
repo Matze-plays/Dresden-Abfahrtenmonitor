@@ -13,6 +13,10 @@
   --border-color: #2f3542;
 }
 
+html {
+  font-size: 22px;
+}
+
 * {
   box-sizing: border-box;
   margin: 0;
